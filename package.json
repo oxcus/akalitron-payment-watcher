@@ -1,0 +1,17 @@
+{
+  "name": "tron-payment-watcher",
+  "version": "1.0.0",
+  "description": "开源Akali TRON波场靓号（https://oxc.us) 链上到账监控：TRC20(USDT) + TRX，双源容灾（TronGrid + Tronscan），微单位精确匹配",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/index.js --once",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["tron", "trc20", "usdt", "payment", "watcher", "tronscan", "trongrid"],
+  "license": "MIT"
+}
